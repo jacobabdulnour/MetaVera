@@ -112,10 +112,9 @@ HOME = f"""
         <ul>
           <li>You're under 18. Your GP can help.</li>
           <li>You're pregnant, breastfeeding or trying to conceive</li>
-          <li>You have a current eating disorder. Specialist support comes first: the Butterfly National Helpline is <span class="helpline">1800 33 4673</span>.</li>
+          <li>You have, or have had, an eating disorder. This service isn't suitable, but the Butterfly National Helpline offers free, confidential support on <span class="helpline">1800 33 4673</span>.</li>
           <li>You've lost weight without trying, or you're acutely unwell. See your GP, or call 000 in an emergency.</li>
         </ul>
-        <p class="help">Had an eating disorder in the past? You may still be suitable. We'll talk it through carefully before any decision.</p>
       </div>
     </div>
     <div class="bmi">
@@ -223,7 +222,7 @@ ARTICLES = [
   <li>Have a list of your current medicines and any recent blood test results, if you have them.</li>
 </ul>
 <h2>During the appointment</h2>
-<p>We'll talk about your weight history, what you've tried before, your goals, and any other health conditions. We'll also check for things that would make some treatments unsafe or need a different approach, such as pregnancy plans or a history of an eating disorder.</p>
+<p>We'll talk about your weight history, what you've tried before, your goals, and any other health conditions. We'll also check for anything that would make treatment unsafe or mean this service isn't right for you, such as pregnancy plans or a current or past eating disorder.</p>
 <p>Then we'll go through your options together, including nutrition, activity, sleep and, where appropriate, medical treatment. You'll have time to ask questions, including about costs.</p>
 <h2>After the appointment</h2>
 <ul>
