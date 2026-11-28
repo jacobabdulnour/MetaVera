@@ -74,7 +74,7 @@ def layout(p):
       <div class="stack">
         <a class="brand" href="index.html">{BRAND_MARK}<span>{PRACTICE}</span></a>
         <p>Doctor-led weight management by video, Australia-wide.<br>Appointments on evenings and weekends.</p>
-        <p>19 Hossack Ave, Coburg North VIC 3058<br>Email: <a class="js-email" href="mailto:{EMAIL}">{EMAIL}</a></p>
+        <p>Email: <a class="js-email" href="mailto:{EMAIL}">{EMAIL}</a></p>
       </div>
       <div>
         <h3>Practice</h3>

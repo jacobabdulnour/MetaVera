@@ -327,7 +327,7 @@ PRIVACY = legal("Privacy policy", "How we collect, use and protect your personal
 <h2>Where it's stored</h2>
 <p>Your records are kept in our clinical software, Cliniko, which stores Australian practices' data on servers in Australia. We keep health records for at least the period required by law.</p>
 <h2>Access and correction</h2>
-<p>You can ask for a copy of your records, or ask us to correct them, by emailing reception@metavera.com.au or writing to us at 19 Hossack Ave, Coburg North VIC 3058. We'll respond within 30 days.</p>
+<p>You can ask for a copy of your records, or ask us to correct them, by emailing reception@metavera.com.au. We'll respond within 30 days.</p>
 <h2>Complaints about privacy</h2>
 <p>Please contact us first. If you're not satisfied, you can contact the Office of the Australian Information Commissioner at <a href="https://www.oaic.gov.au">oaic.gov.au</a> or on 1300 363 992.</p>
 """)
