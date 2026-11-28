@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://metavera.com.au/sitemap.xml
