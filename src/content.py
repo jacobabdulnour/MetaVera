@@ -14,7 +14,7 @@ def page(file, key, title, desc, body):
     return {"file": file, "key": key, "title": title, "desc": desc, "body": body}
 
 BOOK = '<a class="btn btn-primary js-book" href="https://metavera.au5.cliniko.com/bookings" target="_blank" rel="noopener">Book now</a>'
-REVIEWED = '<p class="reviewed">Written and last reviewed by Dr <span class="placeholder">Your Name</span> (AHPRA <span class="placeholder">MED0000000000</span>), <span class="placeholder">January 2027</span>. General information only. It isn\'t personal medical advice.</p>'
+REVIEWED = '<p class="reviewed">Written and last reviewed by Dr Jacob Abdulnour (AHPRA MED0002776264), <span class="placeholder">January 2027</span>. General information only. It isn\'t personal medical advice.</p>'
 DRAFT_LEGAL = '<p class="draft-note"><strong>Draft for review.</strong> This page needs checking by a health lawyer or Miga\'s practice support team before launch. Bracketed items need your details.</p>'
 
 # ---------------------------------------------------------------- Home
@@ -163,12 +163,12 @@ HOME = f"""
 # ---------------------------------------------------------------- About
 ABOUT = f"""
 <div class="wrap">
-  <div class="page-head"><p class="eyebrow">About the doctor</p><h1 style="margin-top:12px">Dr <span class="placeholder">Your Name</span></h1><p class="lede">A doctor with a special interest in weight management, offering private video consults Australia-wide.</p></div>
+  <div class="page-head"><p class="eyebrow">About the doctor</p><h1 style="margin-top:12px">Dr Jacob Abdulnour</h1><p class="lede">A doctor with a special interest in weight management, offering private video consults Australia-wide.</p></div>
   <div class="about-grid">
     <div>
       <div class="photo">Photo goes here<br>(head and shoulders, plain background)</div>
       <div class="idcard">
-        <span><strong>AHPRA registration:</strong> <span class="placeholder">MED0000000000</span></span>
+        <span><strong>AHPRA registration:</strong> MED0002776264</span>
         <span><a href="https://www.ahpra.gov.au/Registration/Registers-of-Practitioners.aspx">Check my registration on the AHPRA register</a></span>
       </div>
     </div>
@@ -303,16 +303,16 @@ def legal(title, lede, html):
   <div class="prose">
 {DRAFT_LEGAL}
 {html}
-<p class="reviewed">Last updated <span class="placeholder">[date]</span>.</p>
+<p class="reviewed">Last updated 28 November 2026.</p>
   </div>
 </div>
 """
 
 PRIVACY = legal("Privacy policy", "How we collect, use and protect your personal and health information.", """
-<p>Metavera (ABN <span class="placeholder">[ABN]</span>) is bound by the <em>Privacy Act 1988</em> (Cth) and the Australian Privacy Principles. Because we see patients across Australia, state and territory health records laws may also apply.</p>
+<p>Metavera (ABN 56 848 139 288) is bound by the <em>Privacy Act 1988</em> (Cth) and the Australian Privacy Principles. Because we see patients across Australia, state and territory health records laws may also apply.</p>
 <h2>What we collect</h2>
 <ul>
-  <li><strong>Through our booking and clinical system (Halaxy):</strong> your name, contact details, date of birth, payment details, Medicare details if you provide them, health questionnaire answers, consult notes, test results, prescriptions and correspondence.</li>
+  <li><strong>Through our booking and clinical system (Cliniko) and our prescribing software (Parchment):</strong> your name, contact details, date of birth, payment details, Medicare details if you provide them, health questionnaire answers, consult notes, test results, prescriptions and correspondence.</li>
   <li><strong>Through this website:</strong> no health information. We use cookie-free analytics that count page visits without identifying you. We don't use advertising or tracking pixels.</li>
   <li><strong>By email:</strong> anything you choose to send. Please don't email detailed health information, because email isn't fully secure.</li>
 </ul>
@@ -326,7 +326,7 @@ PRIVACY = legal("Privacy policy", "How we collect, use and protect your personal
   <li>Others where the law requires or allows it, for example to prevent a serious threat to someone's life, health or safety</li>
 </ul>
 <h2>Where it's stored</h2>
-<p>Your records are kept in our clinical software. <span class="placeholder">[Confirm with Halaxy where its data is hosted, and state that here.]</span> We keep health records for at least the period required by law.</p>
+<p>Your records are kept in our clinical software, Cliniko, which stores Australian practices' data on servers in Australia. We keep health records for at least the period required by law.</p>
 <h2>Access and correction</h2>
 <p>You can ask for a copy of your records, or ask us to correct them, by emailing reception@metavera.com.au or writing to us at 19 Hossack Ave, Coburg North VIC 3058. We'll respond within 30 days.</p>
 <h2>Complaints about privacy</h2>
