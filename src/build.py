@@ -52,7 +52,6 @@ def layout(p):
 <!-- Analytics: add a cookie-free script here at launch (e.g. Cloudflare Web Analytics or Plausible). No ad pixels. -->
 </head>
 <body>
-<div class="draft-bar"><div class="wrap"><strong>Draft site.</strong> <span>Placeholder doctor details. Not yet reviewed for compliance.</span></div></div>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">{BRAND_MARK}<span>{PRACTICE}</span></a>

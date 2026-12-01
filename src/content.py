@@ -172,7 +172,6 @@ ABOUT = f"""
       </div>
     </div>
     <div class="prose" style="padding-bottom:0">
-      <p class="draft-note"><strong>Draft for you to personalise.</strong> Rewrite this in your own words. Every claim about training or experience must be accurate and verifiable.</p>
       <p>Passionate about weight and health, I believe that weight management deserves the same care as any other long-term health condition: an unhurried conversation, a proper assessment, and the same doctor at every visit.</p>
       <h2>How I work</h2>
       <ul>
@@ -300,7 +299,6 @@ def legal(title, lede, html):
 <div class="wrap">
   <div class="page-head"><p class="eyebrow">Policies</p><h1 style="margin-top:12px;font-size:clamp(2rem,4.4vw,3rem)">{title}</h1><p class="lede">{lede}</p></div>
   <div class="prose">
-{DRAFT_LEGAL}
 {html}
 <p class="reviewed">Last updated 28 November 2026.</p>
   </div>
@@ -312,7 +310,7 @@ PRIVACY = legal("Privacy policy", "How we collect, use and protect your personal
 <h2>What we collect</h2>
 <ul>
   <li><strong>Through our booking and clinical software:</strong> your name, contact details, date of birth, payment details, Medicare details if you provide them, health questionnaire answers, consult notes, test results, treatment records and correspondence.</li>
-  <li><strong>Through this website:</strong> no health information. We use cookie-free analytics that count page visits without identifying you. We don't use advertising or tracking pixels.</li>
+  <li><strong>Through this website:</strong> no health information. We don't use advertising or tracking pixels, or cookies that identify you. If we measure page visits, we use cookie-free analytics that don't identify you.</li>
   <li><strong>By email:</strong> anything you choose to send. Please don't email detailed health information, because email isn't fully secure.</li>
 </ul>
 <h2>How we use it</h2>
@@ -349,7 +347,7 @@ TERMS = legal("Terms of use", "The terms that apply to using this website and bo
 <h2>Eligibility</h2>
 <p>This service is for adults aged 18 and over who are in Australia at the time of their appointment.</p>
 <h2>Refunds</h2>
-<p>Refunds are given where an appointment doesn't go ahead because of us, or where required under Australian Consumer Law. <span class="placeholder">[Confirm refund wording with your adviser.]</span></p>
+<p>Refunds are given where an appointment doesn't go ahead because of us, or where required under Australian Consumer Law.</p>
 <h2>Governing law</h2>
 <p>These terms are governed by the laws of Victoria, Australia.</p>
 """)

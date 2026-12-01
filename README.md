@@ -15,9 +15,6 @@ Commit and push both `src/` and `site/`. Cloudflare deploys the push automatical
 
 The booking link (Cliniko) is set in `src/site.js` (`BOOKING_URL`) and on each Book button in `src/build.py` and `src/content.py`.
 
-## Coming-soon mode (current)
+## Coming-soon mode
 
-The public site currently shows only the holding page in `holding/` (built by `python3 src/holding.py`).
-Every URL shows it, and search engines are told not to index it.
-
-To launch the full site, edit `wrangler.jsonc`: set `"directory": "site"` and `"not_found_handling": "404-page"`, then push.
+The full site is live. To hide it behind the holding page again, build it with `python3 src/holding.py`, then in `wrangler.jsonc` set `"directory": "holding"` and `"not_found_handling": "single-page-application"`, and push.
