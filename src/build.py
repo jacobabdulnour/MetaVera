@@ -73,7 +73,7 @@ def layout(p):
     <div class="footer-grid">
       <div class="stack">
         <a class="brand" href="index.html">{BRAND_MARK}<span>{PRACTICE}</span></a>
-        <p>Doctor-led weight management by video, Australia-wide.<br>Appointments on evenings and weekends.</p>
+        <p>Doctor-led weight management by video, Australia-wide.<br>Appointments available, including evenings and weekends.</p>
         <p>Email: <a class="js-email" href="mailto:{EMAIL}">{EMAIL}</a></p>
       </div>
       <div>
@@ -98,7 +98,7 @@ def layout(p):
     <p class="fine">© 2027 {PRACTICE}. ABN 56 848 139 288. Consultations are provided by Dr Jacob Abdulnour, AHPRA registration MED0002776264. Information on this site is general and isn't a substitute for advice from your own doctor.</p>
   </div>
 </footer>
-<div class="mobile-book"><span>Video consults · evenings &amp; weekends</span><a class="btn btn-primary js-book" href="https://metavera.au5.cliniko.com/bookings" target="_blank" rel="noopener">Book now</a></div>
+<div class="mobile-book"><span>Video consults · days, evenings &amp; weekends</span><a class="btn btn-primary js-book" href="https://metavera.au5.cliniko.com/bookings" target="_blank" rel="noopener">Book now</a></div>
 <div class="toast" id="toast" role="status" hidden></div>
 <script src="site.js"></script>
 </body>

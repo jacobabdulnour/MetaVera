@@ -28,7 +28,7 @@ HOME = f"""
       <div class="hero-actions">{BOOK}<a class="btn btn-ghost" href="#how">How it works</a></div>
       <ul class="badges">
         <li>{ICON["video"]}Video consults Australia-wide</li>
-        <li>{ICON["moon"]}Evenings and weekends</li>
+        <li>{ICON["moon"]}Evenings and weekends available</li>
         <li>{ICON["nosub"]}No subscription</li>
       </ul>
     </div>
@@ -51,7 +51,7 @@ HOME = f"""
   <div class="wrap">
     <div class="section-head"><p class="eyebrow">How it works</p><h2>Four steps, all from home</h2></div>
     <ol class="steps">
-      <li><span class="n">01</span><h3>Book and pay online</h3><p>Choose an evening or weekend time that suits you and pay the $89 consult fee by card. No referral needed.</p></li>
+      <li><span class="n">01</span><h3>Book and pay online</h3><p>Choose a time that suits you, including evenings and weekends, and pay the $89 consult fee by card. No referral needed.</p></li>
       <li><span class="n">02</span><h3>Tell us about your health</h3><p>Complete a short, secure health questionnaire before your appointment. Have a recent measured weight ready, from a pharmacy or your GP, or your own scales for a weigh-in on video.</p></li>
       <li><span class="n">03</span><h3>Video consult with your doctor</h3><p>A real-time conversation of 20 to 30 minutes about your health, history and goals. If you need blood tests, you can have them at a collection centre near you.</p></li>
       <li><span class="n">04</span><h3>Your plan and follow-up</h3><p>You'll leave with a clear plan. If a prescription is right for you, an eScript goes to your chosen pharmacy. Follow-ups are by video or phone.</p></li>
@@ -152,7 +152,7 @@ HOME = f"""
 <section>
   <div class="wrap">
     <div class="cta-band">
-      <div><h2>Ready to talk it through?</h2><p>Book a 20 to 30 minute video consult for $89. Appointments are available on evenings and weekends.</p></div>
+      <div><h2>Ready to talk it through?</h2><p>Book a 20 to 30 minute video consult for $89. Daytime, evening and weekend appointments are available.</p></div>
       {BOOK}
     </div>
   </div>
@@ -188,7 +188,7 @@ ABOUT = f"""
         <li>Training in eating disorders through the InsideOut Institute</li>
       </ul>
       <h2>Appointments</h2>
-      <p>I consult by video on evenings and weekends, so appointments fit around work and family. Follow-ups can be by phone where clinically appropriate.</p>
+      <p>I consult by video during the day, in the evenings and on weekends, so appointments can fit around work and family. Follow-ups can be by phone where clinically appropriate.</p>
       <div style="margin-top:8px">{BOOK}</div>
     </div>
   </div>
