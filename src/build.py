@@ -9,6 +9,7 @@ OUT = SRC.parent / "site"
 PRACTICE = "Metavera"
 EMAIL = "reception@metavera.com.au"
 SITE_URL = "https://metavera.com.au"
+CLINIKO_URL = "https://metavera.au5.cliniko.com/bookings"
 
 def url(p):
     """Clean URL as Cloudflare Pages serves it (about.html -> /about)."""
@@ -58,7 +59,7 @@ def layout(p):
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
       {nav}
-      <a class="btn btn-primary js-book" href="https://metavera.au5.cliniko.com/bookings" target="_blank" rel="noopener">Book now</a>
+      <a class="btn btn-primary js-book" href="/book" target="_blank" rel="noopener">Book now</a>
     </nav>
   </div>
 </header>
@@ -95,7 +96,7 @@ def layout(p):
     <p class="fine">© 2026 {PRACTICE}. ABN 56 848 139 288. Consultations are provided by Dr Jacob Abdulnour, AHPRA registration MED0002776264. Information on this site is general and isn't a substitute for advice from your own doctor.</p>
   </div>
 </footer>
-<div class="mobile-book"><span>Video consults · days, evenings &amp; weekends</span><a class="btn btn-primary js-book" href="https://metavera.au5.cliniko.com/bookings" target="_blank" rel="noopener">Book now</a></div>
+<div class="mobile-book"><span>Video consults · days, evenings &amp; weekends</span><a class="btn btn-primary js-book" href="/book" target="_blank" rel="noopener">Book now</a></div>
 <div class="toast" id="toast" role="status" hidden></div>
 <script src="site.js"></script>
 </body>
@@ -120,6 +121,33 @@ HEADERS = """/*
   Strict-Transport-Security: max-age=31536000
 """
 
+BOOK_PAGE = f"""<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an appointment · {PRACTICE}</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta http-equiv="refresh" content="2;url={CLINIKO_URL}">
+<style>
+  body {{ margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f5f2ec; color: #13302e;
+         font-family: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif; padding: 24px; text-align: center; }}
+  @media (prefers-color-scheme: dark) {{ body {{ background: #0d1918; color: #e6eeec; }} a {{ color: #63b5ab; }} }}
+  p {{ font-size: 1.1rem; margin: 0 0 12px; }}
+  a {{ color: #0e5c57; text-underline-offset: 3px; }}
+</style>
+</head>
+<body>
+<main>
+  <p>Taking you to our booking page…</p>
+  <p><a href="{CLINIKO_URL}">Continue to booking</a></p>
+</main>
+<script>setTimeout(function () {{ location.replace("{CLINIKO_URL}"); }}, 600);</script>
+</body>
+</html>
+"""
+
 def main():
     OUT.mkdir(exist_ok=True)
     for p in PAGES:
@@ -132,6 +160,7 @@ def main():
         shutil.copy(SRC / f, OUT / f)
     shutil.copytree(SRC / "images", OUT / "images", dirs_exist_ok=True)
     (OUT / "favicon.svg").write_text(FAVICON, encoding="utf-8")
+    (OUT / "book.html").write_text(BOOK_PAGE, encoding="utf-8")
     (OUT / "_headers").write_text(HEADERS, encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     urls = "\n".join(f"  <url><loc>{url(p)}</loc></url>" for p in PAGES)

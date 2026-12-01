@@ -1,6 +1,7 @@
 // Metavera — site script
-// Set this to your Halaxy online-booking page URL before launch.
-const BOOKING_URL = "https://metavera.au5.cliniko.com/bookings";
+// Book buttons go to /book, which records the click in Cloudflare Web Analytics
+// and then forwards to Cliniko (see BOOK_PAGE in build.py).
+const BOOKING_URL = "/book";
 
 (function () {
   // Mobile menu

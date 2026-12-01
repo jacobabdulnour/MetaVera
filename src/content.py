@@ -13,7 +13,7 @@ ICON = {
 def page(file, key, title, desc, body):
     return {"file": file, "key": key, "title": title, "desc": desc, "body": body}
 
-BOOK = '<a class="btn btn-primary js-book" href="https://metavera.au5.cliniko.com/bookings" target="_blank" rel="noopener">Book now</a>'
+BOOK = '<a class="btn btn-primary js-book" href="/book" target="_blank" rel="noopener">Book now</a>'
 REVIEWED = '<p class="reviewed">Written and last reviewed by Dr Jacob Abdulnour (AHPRA MED0002776264), <span class="placeholder">January 2027</span>. General information only. It isn\'t personal medical advice.</p>'
 DRAFT_LEGAL = '<p class="draft-note"><strong>Draft for review.</strong> This page needs checking by a health lawyer or Miga\'s practice support team before launch. Bracketed items need your details.</p>'
 
