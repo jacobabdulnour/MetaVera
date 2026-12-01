@@ -165,7 +165,10 @@ ABOUT = f"""
   <div class="page-head"><p class="eyebrow">About the doctor</p><h1 style="margin-top:12px">Dr Jacob Abdulnour</h1><p class="lede">A doctor with a special interest in weight management, offering private video consults Australia-wide.</p></div>
   <div class="about-grid">
     <div>
-      <div class="photo">Photo goes here<br>(head and shoulders, plain background)</div>
+      <picture class="photo">
+        <source srcset="images/dr-jacob-abdulnour.webp" type="image/webp">
+        <img src="images/dr-jacob-abdulnour.jpg" width="640" height="829" alt="Dr Jacob Abdulnour">
+      </picture>
       <div class="idcard">
         <span><strong>AHPRA registration:</strong> MED0002776264</span>
         <span><a href="https://www.ahpra.gov.au/Registration/Registers-of-Practitioners.aspx">Check my registration on the AHPRA register</a></span>

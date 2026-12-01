@@ -133,6 +133,7 @@ def main():
     (OUT / "404.html").write_text(html404, encoding="utf-8")
     for f in ("styles.css", "site.js"):
         shutil.copy(SRC / f, OUT / f)
+    shutil.copytree(SRC / "images", OUT / "images", dirs_exist_ok=True)
     (OUT / "favicon.svg").write_text(FAVICON, encoding="utf-8")
     (OUT / "_headers").write_text(HEADERS, encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
