@@ -23,7 +23,6 @@ NAV = [
     ("Is it right for you?", "index.html#suitability", "home"),
     ("FAQ", "index.html#faq", "home"),
     ("About", "about.html", "about"),
-    ("Articles", "articles.html", "articles"),
 ]
 
 def layout(p):
@@ -82,7 +81,6 @@ def layout(p):
           <li><a href="index.html#how">How it works</a></li>
           <li><a href="index.html#fees">Fees</a></li>
           <li><a href="about.html">About the doctor</a></li>
-          <li><a href="articles.html">Articles</a></li>
         </ul>
       </div>
       <div>
@@ -95,7 +93,7 @@ def layout(p):
         </ul>
       </div>
     </div>
-    <p class="fine">© 2027 {PRACTICE}. ABN 56 848 139 288. Consultations are provided by Dr Jacob Abdulnour, AHPRA registration MED0002776264. Information on this site is general and isn't a substitute for advice from your own doctor.</p>
+    <p class="fine">© 2026 {PRACTICE}. ABN 56 848 139 288. Consultations are provided by Dr Jacob Abdulnour, AHPRA registration MED0002776264. Information on this site is general and isn't a substitute for advice from your own doctor.</p>
   </div>
 </footer>
 <div class="mobile-book"><span>Video consults · days, evenings &amp; weekends</span><a class="btn btn-primary js-book" href="https://metavera.au5.cliniko.com/bookings" target="_blank" rel="noopener">Book now</a></div>
@@ -109,7 +107,7 @@ NOT_FOUND = {"file": "404.html", "key": "404", "title": f"Page not found · {PRA
              "desc": "Page not found.", "body": """
 <div class="wrap"><div class="page-head" style="padding-bottom:96px">
 <p class="eyebrow">Error 404</p><h1 style="margin-top:12px;font-size:clamp(2rem,4.4vw,3rem)">We couldn't find that page</h1>
-<p class="lede">It may have moved. Try the <a href="/">home page</a> or <a href="/articles">articles</a>.</p>
+<p class="lede">It may have moved. Try the <a href="/">home page</a>.</p>
 </div></div>"""}
 
 FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14" fill="#f5f2ec" stroke="#0e5c57" stroke-width="2.6"/><path d="M8 17h16" stroke="#0e5c57" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="17" r="3" fill="#0e5c57"/></svg>

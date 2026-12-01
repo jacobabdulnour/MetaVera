@@ -24,7 +24,7 @@ HOME = f"""
     <div>
       <p class="eyebrow">Medical weight management · Video consults</p>
       <h1 style="margin-top:14px">Medical weight management with the <span class="accent">same doctor, every visit.</span></h1>
-      <p class="lede">Private, doctor-led care by video, Australia-wide. Pay per appointment with no subscription. Prescriptions go to your own pharmacy, and your GP stays in the loop.</p>
+      <p class="lede">Private, doctor-led care by video, Australia-wide. Pay per appointment with no subscription, and your GP stays in the loop.</p>
       <div class="hero-actions">{BOOK}<a class="btn btn-ghost" href="#how">How it works</a></div>
       <ul class="badges">
         <li>{ICON["video"]}Video consults Australia-wide</li>
@@ -42,7 +42,7 @@ HOME = f"""
         <li><span class="dot">Dr</span><span class="when">Week 12</span><span class="what">Follow-up</span><span class="fee num">$59</span></li>
         <li><span class="dot">Dr</span><span class="when">Then</span><span class="what">Review every 3 months</span><span class="fee num">$59</span></li>
       </ol>
-      <p class="track-foot">A typical plan. Your schedule depends on your treatment and how you're going.</p>
+      <p class="track-foot">A typical plan. Your schedule depends on your plan and how you're going.</p>
     </aside>
   </div>
 </section>
@@ -54,8 +54,9 @@ HOME = f"""
       <li><span class="n">01</span><h3>Book and pay online</h3><p>Choose a time that suits you, including evenings and weekends, and pay the $89 consult fee by card. No referral needed.</p></li>
       <li><span class="n">02</span><h3>Tell us about your health</h3><p>Complete a short, secure health questionnaire before your appointment. Have a recent measured weight ready, from a pharmacy or your GP, or your own scales for a weigh-in on video.</p></li>
       <li><span class="n">03</span><h3>Video consult with your doctor</h3><p>A real-time conversation of 20 to 30 minutes about your health, history and goals. If you need blood tests, you can have them at a collection centre near you.</p></li>
-      <li><span class="n">04</span><h3>Your plan and follow-up</h3><p>You'll leave with a clear plan. If a prescription is right for you, an eScript goes to your chosen pharmacy. Follow-ups are by video or phone.</p></li>
+      <li><span class="n">04</span><h3>Your plan and follow-up</h3><p>You'll leave with a clear plan and agreed next steps. Follow-ups are by video or phone.</p></li>
     </ol>
+    <p class="muted" style="margin-top:32px;max-width:65ch">All treatment options have benefits and risks. Your doctor will talk these through with you, so you can make an informed decision.</p>
   </div>
 </section>
 
@@ -65,7 +66,7 @@ HOME = f"""
     <div class="diff">
       <div>{ICON["person"]}<div><h3>The same doctor, every time</h3><p>You won't be passed between clinicians. The doctor who assesses you is the doctor who manages your care.</p></div></div>
       <div>{ICON["card"]}<div><h3>Pay per visit, no subscription</h3><p>You pay for each appointment as you have it. There's no membership, contract or monthly charge.</p></div></div>
-      <div>{ICON["shop"]}<div><h3>Your own pharmacy</h3><p>Prescriptions are sent as eScripts to the pharmacy you choose. We don't sell or supply medicines.</p></div></div>
+      <div>{ICON["video"]}<div><h3>An unhurried first consult</h3><p>Your first appointment runs 20 to 30 minutes, so there's time to cover your history, other health conditions, sleep, mood and eating patterns.</p></div></div>
       <div>{ICON["letter"]}<div><h3>Your GP kept informed</h3><p>With your consent, we send your usual GP a letter after your assessment, so your care stays connected.</p></div></div>
     </div>
   </div>
@@ -85,10 +86,10 @@ HOME = f"""
       </table>
       <ul class="fee-notes">
         <li><strong>Paid by card when you book.</strong> Fees are private. Medicare rebates don't apply, and you don't need a referral.</li>
-        <li><strong>Included:</strong> a pathology request and review of your results, eScripts, and a letter to your GP.</li>
-        <li><strong>Medicine costs are separate.</strong> Medicines for weight management usually aren't subsidised by the PBS, so you pay the pharmacy directly. We'll talk through likely costs before you decide.</li>
-        <li><strong>Cancelling:</strong> please give at least 24 hours' notice. Within 24 hours, or if you miss your appointment, the full fee applies.</li>
-        <li><strong>If treatment isn't right for you,</strong> the consult fee still applies, because you've had a full assessment. You'll leave with a plan and options for other support.</li>
+        <li><strong>Included:</strong> a pathology request and review of your results, and a letter to your GP.</li>
+        <li><strong>Other costs are separate.</strong> Pathology and other provider costs aren't included in our fees.</li>
+        <li><strong>Cancelling:</strong> please give at least 24 hours' notice by emailing <a href="mailto:reception@metavera.com.au">reception@metavera.com.au</a>. Within 24 hours, or if you miss your appointment, the full fee applies.</li>
+        <li><strong>If this service isn't right for you,</strong> the consult fee still applies, because you've had a full assessment. You'll leave with a plan and options for other support.</li>
       </ul>
     </div>
   </div>
@@ -104,7 +105,6 @@ HOME = f"""
           <li>You're 18 or over</li>
           <li>Your BMI is 30 or more, or 27 or more with a weight-related condition such as type 2 diabetes, high blood pressure or sleep apnoea</li>
           <li>You can join a video call from a private space</li>
-          <li>You're already having weight-management treatment with another provider and would like ongoing care with one doctor</li>
         </ul>
       </div>
       <div class="panel caution">
@@ -136,15 +136,12 @@ HOME = f"""
   <div class="wrap">
     <div class="section-head"><p class="eyebrow">FAQ</p><h2>Common questions</h2></div>
     <div class="faq">
-      <details><summary>Why don't you name medicines on this website?</summary><div class="answer"><p>Australian law doesn't allow prescription medicines to be advertised to the public, so we can't name them here. In your consult, your doctor will go through all your options, including any medicines, their benefits, risks and costs.</p></div></details>
-      <details><summary>How much will medicine cost?</summary><div class="answer"><p>It depends on what's prescribed and where you fill it. Medicines for weight management usually aren't subsidised by the PBS, so you pay the pharmacy directly, and the monthly cost can be significant. We'll go through likely costs before you decide, and you're free to compare prices between pharmacies.</p></div></details>
       <details><summary>Do I need a referral or a Medicare card?</summary><div class="answer"><p>You don't need a referral. Our fees are private, so Medicare rebates don't apply to appointments. If you need blood tests, the pathology provider will tell you about any costs. Many tests are bulk-billed with a Medicare card.</p></div></details>
-      <details><summary>What happens if I'm not suitable for treatment?</summary><div class="answer"><p>Sometimes the safest advice is not to start treatment, or to get other support first. If that's the case, we'll explain why and give you a plan, which may include a referral or a letter to your GP. The consult fee still applies, because you've had a full assessment.</p></div></details>
-      <details><summary>What happens after my first appointment?</summary><div class="answer"><p>Treatment often starts at the first appointment. Sometimes it's safer to wait for blood test results first, and your doctor will explain which applies to you.</p><p>If your results show anything that needs attention, we'll call you at no charge. Otherwise, we'll go through them at your first follow-up. Follow-ups are usually every 4 weeks while your treatment is being adjusted, then every 3 months.</p></div></details>
+      <details><summary>What happens if this service isn't right for me?</summary><div class="answer"><p>Sometimes the safest advice is to get other support first. If that's the case, we'll explain why and give you a plan, which may include a referral or a letter to your GP. The consult fee still applies, because you've had a full assessment.</p></div></details>
+      <details><summary>What happens after my first appointment?</summary><div class="answer"><p>You'll leave your first appointment with a plan. If your blood test results show anything that needs attention, we'll call you at no charge. Otherwise, we'll go through them at your first follow-up.</p><p>Follow-ups are usually every 4 weeks at first, then every 3 months.</p></div></details>
       <details><summary>Can I have follow-ups by phone?</summary><div class="answer"><p>Yes, where it's clinically appropriate. Your first appointment is always by video. After that, follow-ups can be by video or phone.</p></div></details>
-      <details><summary>Can I use my own pharmacy?</summary><div class="answer"><p>Yes. Prescriptions are sent as an eScript to your phone or email, and you can take it to any pharmacy in Australia.</p></div></details>
       <details><summary>Is my information private?</summary><div class="answer"><p>Your health information is held in secure clinical software and handled under Australian privacy law. This website doesn't collect health information. We only share your information with your GP or other providers with your consent, or where the law requires it. Read our <a href="privacy.html">privacy policy</a>.</p></div></details>
-      <details><summary>What if I want to stop treatment?</summary><div class="answer"><p>You can stop at any time. Please talk to us first, because stopping some treatments works best with a plan. We'll update your GP too.</p></div></details>
+      <details><summary>Can I stop at any time?</summary><div class="answer"><p>Yes. There's no contract or subscription. Just let us know, and we'll update your GP so your care stays connected.</p></div></details>
     </div>
   </div>
 </section>
@@ -314,7 +311,7 @@ PRIVACY = legal("Privacy policy", "How we collect, use and protect your personal
 <p>Metavera (ABN 56 848 139 288) is bound by the <em>Privacy Act 1988</em> (Cth) and the Australian Privacy Principles. Because we see patients across Australia, state and territory health records laws may also apply.</p>
 <h2>What we collect</h2>
 <ul>
-  <li><strong>Through our booking and clinical system (Cliniko) and our prescribing software (Parchment):</strong> your name, contact details, date of birth, payment details, Medicare details if you provide them, health questionnaire answers, consult notes, test results, prescriptions and correspondence.</li>
+  <li><strong>Through our booking and clinical software:</strong> your name, contact details, date of birth, payment details, Medicare details if you provide them, health questionnaire answers, consult notes, test results, treatment records and correspondence.</li>
   <li><strong>Through this website:</strong> no health information. We use cookie-free analytics that count page visits without identifying you. We don't use advertising or tracking pixels.</li>
   <li><strong>By email:</strong> anything you choose to send. Please don't email detailed health information, because email isn't fully secure.</li>
 </ul>
@@ -323,7 +320,7 @@ PRIVACY = legal("Privacy policy", "How we collect, use and protect your personal
 <h2>Who we share it with</h2>
 <ul>
   <li>Your usual GP and other health providers involved in your care, with your consent</li>
-  <li>Pathology providers and pharmacies, to carry out your tests and prescriptions</li>
+  <li>Pathology providers and other health providers involved in your care, to carry out your tests and treatment</li>
   <li>Service providers who help us operate, such as our clinical software provider and payment processor, under confidentiality obligations</li>
   <li>Others where the law requires or allows it, for example to prevent a serious threat to someone's life, health or safety</li>
 </ul>
@@ -342,13 +339,13 @@ TERMS = legal("Terms of use", "The terms that apply to using this website and bo
 <ul>
   <li>Fees are shown on our <a href="index.html#fees">fees section</a> and are paid by card when you book. Fees are private, and Medicare rebates don't apply.</li>
   <li>The consult fee applies once an assessment has been provided, including when treatment isn't recommended.</li>
-  <li>Medicine, pathology and other provider costs are separate.</li>
+  <li>Pathology and other provider costs are separate.</li>
   <li>We may update fees. Changes won't affect appointments you've already booked and paid for.</li>
 </ul>
 <h2>Cancellations and missed appointments</h2>
-<p>Please give at least 24 hours' notice to cancel or reschedule, using the link in your confirmation email. If you cancel within 24 hours, or don't attend, the full fee is charged. If we need to cancel, we'll offer another time or a full refund.</p>
-<h2>Prescribing</h2>
-<p>Prescriptions are issued only after a real-time consult and only where clinically appropriate. Booking an appointment doesn't guarantee a prescription.</p>
+<p>Please give at least 24 hours' notice to cancel or reschedule, by emailing reception@metavera.com.au. If you cancel within 24 hours, or don't attend, the full fee is charged. If we need to cancel, we'll offer another time or a full refund.</p>
+<h2>Clinical decisions</h2>
+<p>Any treatment is recommended only after a real-time consult and only where clinically appropriate. All treatment options have benefits and risks, which your doctor will discuss with you. Booking an appointment doesn't guarantee any particular treatment.</p>
 <h2>Eligibility</h2>
 <p>This service is for adults aged 18 and over who are in Australia at the time of their appointment.</p>
 <h2>Refunds</h2>
@@ -398,9 +395,12 @@ COMPLAINTS = legal("Feedback and complaints", "We want to hear from you, especia
 PAGES = [
     page("index.html", "home", "Metavera · Medical Weight Management", "Doctor-led weight management by video, Australia-wide. The same doctor every visit, pay per appointment, no subscription.", HOME),
     page("about.html", "about", "About the Doctor · Metavera", "About the doctor at Metavera.", ABOUT),
-    page("articles.html", "articles", "Articles · Metavera", "Plain-English articles about weight and health.", ARTICLES_INDEX),
     page("privacy.html", "legal", "Privacy Policy · Metavera", "Privacy policy.", PRIVACY),
     page("terms.html", "legal", "Terms of Use · Metavera", "Terms of use.", TERMS),
     page("telehealth-consent.html", "legal", "Telehealth Consent · Metavera", "Telehealth consent.", CONSENT),
     page("complaints.html", "legal", "Feedback and Complaints · Metavera", "Feedback and complaints.", COMPLAINTS),
-] + [page(f, "articles", f"{t} · Metavera", s, article_body(t, s, m, h)) for f, t, s, m, h in ARTICLES]
+]
+# Articles are switched off for now. To restore them, add ARTICLES_INDEX and the
+# article pages back to PAGES, and the Articles links in build.py (NAV and footer).
+# PAGES += [page("articles.html", "articles", "Articles · Metavera", "Plain-English articles about weight and health.", ARTICLES_INDEX)]
+# PAGES += [page(f, "articles", f"{t} · Metavera", s, article_body(t, s, m, h)) for f, t, s, m, h in ARTICLES]
