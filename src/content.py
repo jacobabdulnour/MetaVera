@@ -176,7 +176,7 @@ ABOUT = f"""
     </div>
     <div class="prose" style="padding-bottom:0">
       <p class="draft-note"><strong>Draft for you to personalise.</strong> Rewrite this in your own words. Every claim about training or experience must be accurate and verifiable.</p>
-      <p>I started this practice because weight management deserves the same care as any other long-term health condition: an unhurried conversation, a proper assessment, and the same doctor at every visit.</p>
+      <p>Passionate about weight and health, I believe that weight management deserves the same care as any other long-term health condition: an unhurried conversation, a proper assessment, and the same doctor at every visit.</p>
       <h2>How I work</h2>
       <ul>
         <li><strong>You see me every time.</strong> I do your assessment, your follow-ups and any results calls myself.</li>
