@@ -41,7 +41,8 @@ def layout(p):
 <link rel="canonical" href="{url(p)}">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<meta name="theme-color" content="#0e5c57">
+<meta name="theme-color" content="#2f4a2c">
+<script>/* Dark mode 7pm–7am in the visitor's local time, light mode otherwise */(function(){{var h=new Date().getHours();document.documentElement.setAttribute("data-theme",(h>=19||h<7)?"dark":"light");}})();</script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{PRACTICE}">
 <meta property="og:title" content="{p["title"]}">
@@ -133,11 +134,11 @@ BOOK_PAGE = f"""<!DOCTYPE html>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta http-equiv="refresh" content="2;url={CLINIKO_URL}">
 <style>
-  body {{ margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f5f2ec; color: #13302e;
+  body {{ margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f5f2ec; color: #1c2b1b;
          font-family: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif; padding: 24px; text-align: center; }}
-  @media (prefers-color-scheme: dark) {{ body {{ background: #0d1918; color: #e6eeec; }} a {{ color: #63b5ab; }} }}
+  @media (prefers-color-scheme: dark) {{ body {{ background: #101810; color: #e8ece3; }} a {{ color: #9db889; }} }}
   p {{ font-size: 1.1rem; margin: 0 0 12px; }}
-  a {{ color: #0e5c57; text-underline-offset: 3px; }}
+  a {{ color: #2f4a2c; text-underline-offset: 3px; }}
 </style>
 </head>
 <body>
